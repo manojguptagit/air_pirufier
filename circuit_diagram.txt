@@ -1,0 +1,224 @@
+ARDUINO AIR PURIFIER CIRCUIT DIAGRAM
+=====================================
+
+Power Supply Connections:
+------------------------
+12V Power Supply
+├── 12V+ ──────────────────> Fan (+)
+├── 12V+ ──────────────────> Voltage Regulator (LM7805) Input
+└── GND ───────────────────> Fan (-)
+                           └── Voltage Regulator GND
+                               └── Arduino GND
+
+5V Power Supply (from LM7805):
+├── 5V+ ──────────────────> Arduino VIN
+├── 5V+ ──────────────────> MAX7219 VCC
+├── 5V+ ──────────────────> DSM501A VCC
+├── 5V+ ──────────────────> LDR (via 10K resistor)
+└── 5V+ ──────────────────> Buttons (via 10K pull-up resistors)
+
+Ground Connections:
+------------------
+Arduino GND ──────────────> MAX7219 GND
+Arduino GND ──────────────> DSM501A GND
+Arduino GND ──────────────> LDR (other terminal)
+Arduino GND ──────────────> Buttons (common ground)
+
+Signal Connections:
+------------------
+
+1. DSM501A DUST SENSOR:
+   DSM501A Signal Pin ────> Arduino Pin 2 (Digital Input)
+
+2. MAX7219 LED MATRIX DISPLAY (4 blocks):
+   MAX7219 DIN ──────────> Arduino Pin 11 (Data)
+   MAX7219 CLK ──────────> Arduino Pin 13 (Clock)
+   MAX7219 CS ───────────> Arduino Pin 10 (Chip Select)
+
+3. LDR (Light Dependent Resistor):
+   LDR ──────────────────> 10K Resistor ──> 5V
+   LDR ──────────────────> Arduino A0 (Analog Input)
+
+4. BRIGHTNESS CONTROL BUTTON:
+   Button Pin 1 ─────────> 10K Resistor ──> 5V
+   Button Pin 1 ─────────> Arduino Pin 3 (Digital Input with internal pull-up)
+   Button Pin 2 ─────────> Arduino GND
+
+5. FAN CONTROL BUTTON:
+   Button Pin 1 ─────────> 10K Resistor ──> 5V
+   Button Pin 1 ─────────> Arduino Pin 4 (Digital Input with internal pull-up)
+   Button Pin 2 ─────────> Arduino GND
+
+6. PWM FAN CONTROL:
+   Arduino Pin 9 (PWM) ──> MOSFET Gate (IRF540 or similar)
+   MOSFET Drain ─────────> Fan (-)
+   MOSFET Source ────────> Arduino GND
+   MOSFET Gate ──────────> 10K Resistor ──> Arduino GND (pull-down)
+
+Detailed Component Layout:
+=========================
+
+ARDUINO UNO/NANO:
+┌─────────────────────────────────────┐
+│  ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐  │
+│  │1│ │2│ │3│ │4│ │5│ │6│ │7│ │8│  │
+│  └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘  │
+│  ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐  │
+│  │9│ │10│ │11│ │12│ │13│ │A0│ │A1│ │A2│  │
+│  └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘  │
+│  ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐  │
+│  │A3│ │A4│ │A5│ │5V│ │GND│ │VIN│ │  │
+│  └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘  │
+└─────────────────────────────────────┘
+
+Pin Connections:
+Pin 2  ──> DSM501A Signal
+Pin 3  ──> Brightness Button (with 10K pull-up)
+Pin 4  ──> Fan Control Button (with 10K pull-up)
+Pin 9  ──> PWM Fan Control (via MOSFET)
+Pin 10 ──> MAX7219 CS
+Pin 11 ──> MAX7219 DIN
+Pin 13 ──> MAX7219 CLK
+A0    ──> LDR (with 10K voltage divider)
+
+MAX7219 DISPLAY MODULE (4 blocks):
+┌─────────────────────────────────────┐
+│  ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐  │
+│  │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │  │
+│  └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘  │
+│  ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐  │
+│  │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │  │
+│  └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘  │
+│  ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐  │
+│  │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │  │
+│  └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘  │
+│  ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐ ┌─┐  │
+│  │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │  │
+│  └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘ └─┘  │
+└─────────────────────────────────────┘
+
+Connections:
+VCC ──> 5V
+GND ──> Arduino GND
+DIN ──> Arduino Pin 11
+CLK ──> Arduino Pin 13
+CS  ──> Arduino Pin 10
+
+DSM501A DUST SENSOR:
+┌─────────────────┐
+│    DSM501A      │
+│  ┌─────────────┐ │
+│  │   LENS      │ │
+│  └─────────────┘ │
+│  VCC  GND  SIG   │
+└─────────────────┘
+
+Connections:
+VCC ──> 5V
+GND ──> Arduino GND
+SIG ──> Arduino Pin 2
+
+LDR CIRCUIT:
+┌─────────┐
+│   5V    │
+│    │    │
+│   10K   │
+│    │    │
+│    └────┼────> Arduino A0
+│         │
+│    LDR  │
+│    │    │
+│    └────┼────> Arduino GND
+└─────────┘
+
+BUTTON CIRCUITS:
+Brightness Button:
+┌─────────┐
+│   5V    │
+│    │    │
+│   10K   │
+│    │    │
+│    └────┼────> Arduino Pin 3
+│         │
+│  BUTTON │
+│    │    │
+│    └────┼────> Arduino GND
+└─────────┘
+
+Fan Control Button:
+┌─────────┐
+│   5V    │
+│    │    │
+│   10K   │
+│    │    │
+│    └────┼────> Arduino Pin 4
+│         │
+│  BUTTON │
+│    │    │
+│    └────┼────> Arduino GND
+└─────────┘
+
+PWM FAN CONTROL CIRCUIT:
+┌─────────┐
+│Arduino  │
+│Pin 9    │
+│(PWM)    │
+│    │    │
+│    └────┼────> MOSFET Gate
+│         │
+│   10K   │
+│    │    │
+│    └────┼────> Arduino GND
+└─────────┘
+
+┌─────────┐
+│  12V    │
+│Power    │
+│Supply   │
+│    │    │
+│    └────┼────> Fan (+)
+│         │
+│ MOSFET  │
+│ Drain   │
+│    │    │
+│    └────┼────> Fan (-)
+│         │
+│ MOSFET  │
+│ Source  │
+│    │    │
+│    └────┼────> Arduino GND
+└─────────┘
+
+MOSFET (IRF540 or similar):
+┌─────────┐
+│  GATE   │
+│    │    │
+│    └────┼────> Arduino Pin 9 (via 10K pull-down)
+│         │
+│  DRAIN  │
+│    │    │
+│    └────┼────> Fan (-)
+│         │
+│ SOURCE  │
+│    │    │
+│    └────┼────> Arduino GND
+└─────────┘
+
+Wiring Notes:
+============
+1. Use appropriate wire gauge for power connections
+2. Ensure proper grounding for all components
+3. Use heat shrink or electrical tape for insulation
+4. Double-check all connections before powering on
+5. Test each component individually before full assembly
+6. Use breadboard for initial testing
+7. Consider using a PCB for final assembly
+
+Safety Considerations:
+======================
+1. Ensure proper ventilation for the fan
+2. Use appropriate power supply ratings
+3. Check for short circuits before powering
+4. Keep high voltage components isolated
+5. Use proper enclosure for final assembly
+6. Follow electrical safety guidelines 

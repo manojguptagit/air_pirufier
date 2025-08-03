@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <title>Arduino Air Purifier Circuit Diagram</title>
+  
+  <!-- Arduino Board -->
+  <rect x="50" y="100" width="200" height="300" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="10"/>
+  <text x="150" y="120" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">Arduino Uno/Nano</text>
+  
+  <!-- Arduino Pins -->
+  <rect x="60" y="140" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="67" y="147" font-family="Arial" font-size="10" fill="#666">1</text>
+  <rect x="80" y="140" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="87" y="147" font-family="Arial" font-size="10" fill="#666">2</text>
+  <rect x="100" y="140" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="107" y="147" font-family="Arial" font-size="10" fill="#666">3</text>
+  <rect x="120" y="140" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="127" y="147" font-family="Arial" font-size="10" fill="#666">4</text>
+  <rect x="140" y="140" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="147" y="147" font-family="Arial" font-size="10" fill="#666">5</text>
+  <rect x="160" y="140" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="167" y="147" font-family="Arial" font-size="10" fill="#666">6</text>
+  <rect x="180" y="140" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="187" y="147" font-family="Arial" font-size="10" fill="#666">7</text>
+  <rect x="200" y="140" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="207" y="147" font-family="Arial" font-size="10" fill="#666">8</text>
+  
+  <rect x="60" y="160" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="67" y="167" font-family="Arial" font-size="10" fill="#666">9</text>
+  <rect x="80" y="160" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="87" y="167" font-family="Arial" font-size="10" fill="#666">10</text>
+  <rect x="100" y="160" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="107" y="167" font-family="Arial" font-size="10" fill="#666">11</text>
+  <rect x="120" y="160" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="127" y="167" font-family="Arial" font-size="10" fill="#666">12</text>
+  <rect x="140" y="160" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="147" y="167" font-family="Arial" font-size="10" fill="#666">13</text>
+  <rect x="160" y="160" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="167" y="167" font-family="Arial" font-size="10" fill="#666">A0</text>
+  <rect x="180" y="160" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="187" y="167" font-family="Arial" font-size="10" fill="#666">A1</text>
+  <rect x="200" y="160" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="207" y="167" font-family="Arial" font-size="10" fill="#666">A2</text>
+  
+  <rect x="60" y="180" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="67" y="187" font-family="Arial" font-size="10" fill="#666">A3</text>
+  <rect x="80" y="180" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="87" y="187" font-family="Arial" font-size="10" fill="#666">A4</text>
+  <rect x="100" y="180" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="107" y="187" font-family="Arial" font-size="10" fill="#666">A5</text>
+  <rect x="120" y="180" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="127" y="187" font-family="Arial" font-size="10" fill="#666">5V</text>
+  <rect x="140" y="180" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="147" y="187" font-family="Arial" font-size="10" fill="#666">GND</text>
+  <rect x="160" y="180" width="15" height="8" fill="#ddd" stroke="#666" stroke-width="1"/>
+  <text x="167" y="187" font-family="Arial" font-size="10" fill="#666">VIN</text>
+  
+  <!-- Power Supply -->
+  <rect x="50" y="450" width="120" height="80" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="110" y="470" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">12V Power</text>
+  <circle cx="80" cy="490" r="3" fill="#ff0000"/>
+  <text x="85" y="495" font-family="Arial" font-size="10" fill="#666">12V+</text>
+  <circle cx="80" cy="510" r="3" fill="#0000ff"/>
+  <text x="85" y="515" font-family="Arial" font-size="10" fill="#666">GND</text>
+  
+  <!-- Voltage Regulator -->
+  <rect x="200" y="450" width="100" height="60" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="250" y="470" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">LM7805</text>
+  <text x="250" y="485" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">5V Regulator</text>
+  <circle cx="210" cy="490" r="3" fill="#ff0000"/>
+  <text x="215" y="495" font-family="Arial" font-size="10" fill="#666">IN</text>
+  <circle cx="250" cy="490" r="3" fill="#00ff00"/>
+  <text x="255" y="495" font-family="Arial" font-size="10" fill="#666">OUT</text>
+  <circle cx="290" cy="490" r="3" fill="#0000ff"/>
+  <text x="295" y="495" font-family="Arial" font-size="10" fill="#666">GND</text>
+  
+  <!-- DSM501A Sensor -->
+  <rect x="400" y="100" width="120" height="80" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="460" y="120" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">DSM501A</text>
+  <text x="460" y="135" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">Dust Sensor</text>
+  <circle cx="420" cy="150" r="3" fill="#ff0000"/>
+  <text x="425" y="155" font-family="Arial" font-size="10" fill="#666">VCC</text>
+  <circle cx="440" cy="150" r="3" fill="#0000ff"/>
+  <text x="445" y="155" font-family="Arial" font-size="10" fill="#666">GND</text>
+  <circle cx="460" cy="150" r="3" fill="#00aa00"/>
+  <text x="465" y="155" font-family="Arial" font-size="10" fill="#666">SIG</text>
+  
+  <!-- MAX7219 Display -->
+  <rect x="600" y="100" width="200" height="120" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="700" y="120" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">MAX7219</text>
+  <text x="700" y="135" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">4-Block LED Matrix</text>
+  <rect x="620" y="140" width="160" height="60" fill="#000" opacity="0.1"/>
+  <circle cx="620" cy="170" r="3" fill="#ff0000"/>
+  <text x="625" y="175" font-family="Arial" font-size="10" fill="#666">VCC</text>
+  <circle cx="640" cy="170" r="3" fill="#0000ff"/>
+  <text x="645" y="175" font-family="Arial" font-size="10" fill="#666">GND</text>
+  <circle cx="660" cy="170" r="3" fill="#00aa00"/>
+  <text x="665" y="175" font-family="Arial" font-size="10" fill="#666">DIN</text>
+  <circle cx="680" cy="170" r="3" fill="#00aa00"/>
+  <text x="685" y="175" font-family="Arial" font-size="10" fill="#666">CLK</text>
+  <circle cx="700" cy="170" r="3" fill="#00aa00"/>
+  <text x="705" y="175" font-family="Arial" font-size="10" fill="#666">CS</text>
+  
+  <!-- LDR -->
+  <rect x="400" y="250" width="80" height="60" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="440" y="270" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">LDR</text>
+  <text x="440" y="285" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">Light Sensor</text>
+  <circle cx="420" cy="300" r="3" fill="#ff0000"/>
+  <text x="425" y="305" font-family="Arial" font-size="10" fill="#666">+</text>
+  <circle cx="460" cy="300" r="3" fill="#0000ff"/>
+  <text x="465" y="305" font-family="Arial" font-size="10" fill="#666">-</text>
+  
+  <!-- Buttons -->
+  <rect x="550" y="250" width="60" height="40" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="580" y="270" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">BTN1</text>
+  <text x="580" y="285" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">Brightness</text>
+  <circle cx="560" cy="300" r="3" fill="#ff0000"/>
+  <text x="565" y="305" font-family="Arial" font-size="10" fill="#666">+</text>
+  <circle cx="600" cy="300" r="3" fill="#0000ff"/>
+  <text x="605" y="305" font-family="Arial" font-size="10" fill="#666">-</text>
+  
+  <rect x="650" y="250" width="60" height="40" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="680" y="270" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">BTN2</text>
+  <text x="680" y="285" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">Fan Control</text>
+  <circle cx="660" cy="300" r="3" fill="#ff0000"/>
+  <text x="665" y="305" font-family="Arial" font-size="10" fill="#666">+</text>
+  <circle cx="700" cy="300" r="3" fill="#0000ff"/>
+  <text x="705" y="305" font-family="Arial" font-size="10" fill="#666">-</text>
+  
+  <!-- MOSFET -->
+  <rect x="400" y="400" width="100" height="80" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="450" y="420" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">IRF540</text>
+  <text x="450" y="435" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">MOSFET</text>
+  <circle cx="420" cy="450" r="3" fill="#00aa00"/>
+  <text x="425" y="455" font-family="Arial" font-size="10" fill="#666">GATE</text>
+  <circle cx="450" cy="450" r="3" fill="#ff0000"/>
+  <text x="455" y="455" font-family="Arial" font-size="10" fill="#666">DRAIN</text>
+  <circle cx="480" cy="450" r="3" fill="#0000ff"/>
+  <text x="485" y="455" font-family="Arial" font-size="10" fill="#666">SOURCE</text>
+  
+  <!-- Fan -->
+  <rect x="550" y="400" width="80" height="60" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="590" y="420" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">12V Fan</text>
+  <text x="590" y="435" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">PWM Control</text>
+  <circle cx="570" cy="450" r="3" fill="#ff0000"/>
+  <text x="575" y="455" font-family="Arial" font-size="10" fill="#666">+</text>
+  <circle cx="610" cy="450" r="3" fill="#0000ff"/>
+  <text x="615" y="455" font-family="Arial" font-size="10" fill="#666">-</text>
+  
+  <!-- Resistors -->
+  <rect x="320" y="150" width="20" height="8" fill="#f0f0f0" stroke="#333" stroke-width="1"/>
+  <text x="330" y="156" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">10K</text>
+  <rect x="320" y="170" width="20" height="8" fill="#f0f0f0" stroke="#333" stroke-width="1"/>
+  <text x="330" y="176" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">10K</text>
+  <rect x="320" y="190" width="20" height="8" fill="#f0f0f0" stroke="#333" stroke-width="1"/>
+  <text x="330" y="196" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">10K</text>
+  <rect x="320" y="210" width="20" height="8" fill="#f0f0f0" stroke="#333" stroke-width="1"/>
+  <text x="330" y="216" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">10K</text>
+  <rect x="320" y="230" width="20" height="8" fill="#f0f0f0" stroke="#333" stroke-width="1"/>
+  <text x="330" y="236" text-anchor="middle" font-family="Arial" font-size="10" fill="#666">10K</text>
+  
+  <!-- Power Connections -->
+  <line x1="170" y1="490" x2="200" y2="490" stroke="#ff0000" stroke-width="3"/>
+  <line x1="210" y1="490" x2="250" y2="490" stroke="#ff0000" stroke-width="3"/>
+  <line x1="250" y1="490" x2="280" y2="490" stroke="#ff0000" stroke-width="3"/>
+  <line x1="280" y1="490" x2="280" y2="140" stroke="#ff0000" stroke-width="3"/>
+  <line x1="280" y1="140" x2="420" y2="140" stroke="#ff0000" stroke-width="3"/>
+  <line x1="280" y1="140" x2="620" y2="140" stroke="#ff0000" stroke-width="3"/>
+  <line x1="280" y1="140" x2="560" y2="140" stroke="#ff0000" stroke-width="3"/>
+  <line x1="280" y1="140" x2="660" y2="140" stroke="#ff0000" stroke-width="3"/>
+  
+  <!-- Ground Connections -->
+  <line x1="170" y1="510" x2="200" y2="510" stroke="#0000ff" stroke-width="3"/>
+  <line x1="290" y1="490" x2="290" y2="510" stroke="#0000ff" stroke-width="3"/>
+  <line x1="290" y1="510" x2="320" y2="510" stroke="#0000ff" stroke-width="3"/>
+  <line x1="320" y1="510" x2="320" y2="180" stroke="#0000ff" stroke-width="3"/>
+  <line x1="320" y1="180" x2="440" y2="180" stroke="#0000ff" stroke-width="3"/>
+  <line x1="320" y1="180" x2="640" y2="180" stroke="#0000ff" stroke-width="3"/>
+  <line x1="320" y1="180" x2="600" y2="180" stroke="#0000ff" stroke-width="3"/>
+  <line x1="320" y1="180" x2="700" y2="180" stroke="#0000ff" stroke-width="3"/>
+  <line x1="320" y1="180" x2="460" y2="180" stroke="#0000ff" stroke-width="3"/>
+  <line x1="320" y1="180" x2="480" y2="180" stroke="#0000ff" stroke-width="3"/>
+  
+  <!-- Signal Connections -->
+  <line x1="87" y1="140" x2="460" y2="140" stroke="#00aa00" stroke-width="2"/>
+  <line x1="107" y1="160" x2="560" y2="160" stroke="#00aa00" stroke-width="2"/>
+  <line x1="127" y1="160" x2="700" y2="160" stroke="#00aa00" stroke-width="2"/>
+  <line x1="147" y1="160" x2="420" y2="160" stroke="#00aa00" stroke-width="2"/>
+  <line x1="167" y1="160" x2="460" y2="160" stroke="#00aa00" stroke-width="2"/>
+  <line x1="187" y1="160" x2="660" y2="160" stroke="#00aa00" stroke-width="2"/>
+  <line x1="207" y1="160" x2="700" y2="160" stroke="#00aa00" stroke-width="2"/>
+  <line x1="67" y1="160" x2="420" y2="160" stroke="#00aa00" stroke-width="2"/>
+  
+  <!-- LDR Circuit -->
+  <line x1="280" y1="140" x2="320" y2="140" stroke="#ff0000" stroke-width="3"/>
+  <line x1="320" y1="140" x2="320" y2="154" stroke="#ff0000" stroke-width="3"/>
+  <line x1="320" y1="154" x2="420" y2="154" stroke="#ff0000" stroke-width="3"/>
+  <line x1="420" y1="154" x2="420" y2="300" stroke="#ff0000" stroke-width="3"/>
+  <line x1="460" y1="300" x2="320" y2="300" stroke="#0000ff" stroke-width="3"/>
+  <line x1="320" y1="300" x2="320" y2="188" stroke="#0000ff" stroke-width="3"/>
+  
+  <!-- Button Circuits -->
+  <line x1="560" y1="140" x2="560" y2="300" stroke="#ff0000" stroke-width="3"/>
+  <line x1="600" y1="300" x2="320" y2="300" stroke="#0000ff" stroke-width="3"/>
+  <line x1="660" y1="140" x2="660" y2="300" stroke="#ff0000" stroke-width="3"/>
+  <line x1="700" y1="300" x2="320" y2="300" stroke="#0000ff" stroke-width="3"/>
+  
+  <!-- MOSFET Circuit -->
+  <line x1="67" y1="160" x2="420" y2="160" stroke="#00aa00" stroke-width="2"/>
+  <line x1="420" y1="160" x2="420" y2="450" stroke="#00aa00" stroke-width="2"/>
+  <line x1="450" y1="450" x2="570" y2="450" stroke="#ff0000" stroke-width="3"/>
+  <line x1="480" y1="450" x2="480" y2="180" stroke="#0000ff" stroke-width="3"/>
+  
+  <!-- Fan Connection -->
+  <line x1="610" y1="450" x2="480" y2="450" stroke="#0000ff" stroke-width="3"/>
+  
+  <!-- Pull-down Resistor -->
+  <line x1="420" y1="450" x2="420" y2="470" stroke="#0000ff" stroke-width="3"/>
+  <line x1="420" y1="470" x2="320" y2="470" stroke="#0000ff" stroke-width="3"/>
+  
+  <!-- Legend -->
+  <rect x="900" y="100" width="250" height="200" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="1025" y="120" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">Legend</text>
+  <line x1="920" y1="140" x2="940" y2="140" stroke="#ff0000" stroke-width="3"/>
+  <text x="950" y="145" font-family="Arial" font-size="12" fill="#333">Power (5V/12V)</text>
+  <line x1="920" y1="160" x2="940" y2="160" stroke="#0000ff" stroke-width="3"/>
+  <text x="950" y="165" font-family="Arial" font-size="12" fill="#333">Ground</text>
+  <line x1="920" y1="180" x2="940" y2="180" stroke="#00aa00" stroke-width="2"/>
+  <text x="950" y="185" font-family="Arial" font-size="12" fill="#333">Signal</text>
+  <line x1="920" y1="200" x2="940" y2="200" stroke="#000" stroke-width="2"/>
+  <text x="950" y="205" font-family="Arial" font-size="12" fill="#333">Control</text>
+  
+  <text x="920" y="230" font-family="Arial" font-size="12" fill="#333">Pin Connections:</text>
+  <text x="920" y="245" font-family="Arial" font-size="12" fill="#333">Pin 2 → DSM501A Signal</text>
+  <text x="920" y="260" font-family="Arial" font-size="12" fill="#333">Pin 3 → Brightness Button</text>
+  <text x="920" y="275" font-family="Arial" font-size="12" fill="#333">Pin 4 → Fan Control Button</text>
+  <text x="920" y="290" font-family="Arial" font-size="12" fill="#333">Pin 9 → PWM Fan Control</text>
+  <text x="920" y="305" font-family="Arial" font-size="12" fill="#333">Pin 10 → MAX7219 CS</text>
+  <text x="920" y="320" font-family="Arial" font-size="12" fill="#333">Pin 11 → MAX7219 DIN</text>
+  <text x="920" y="335" font-family="Arial" font-size="12" fill="#333">Pin 13 → MAX7219 CLK</text>
+  <text x="920" y="350" font-family="Arial" font-size="12" fill="#333">A0 → LDR (Light Sensor)</text>
+  
+  <!-- Notes -->
+  <rect x="900" y="350" width="250" height="150" fill="#f0f0f0" stroke="#333" stroke-width="2" rx="5"/>
+  <text x="1025" y="370" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#333">Notes</text>
+  <text x="920" y="390" font-family="Arial" font-size="12" fill="#333">• All resistors are 10KΩ</text>
+  <text x="920" y="405" font-family="Arial" font-size="12" fill="#333">• Use appropriate wire gauge</text>
+  <text x="920" y="420" font-family="Arial" font-size="12" fill="#333">• Check connections before power</text>
+  <text x="920" y="435" font-family="Arial" font-size="12" fill="#333">• Test components individually</text>
+  <text x="920" y="450" font-family="Arial" font-size="12" fill="#333">• Use heat shrink for insulation</text>
+  <text x="920" y="465" font-family="Arial" font-size="12" fill="#333">• Follow safety guidelines</text>
+  <text x="920" y="480" font-family="Arial" font-size="12" fill="#333">• Consider PCB for final build</text>
+</svg> 
